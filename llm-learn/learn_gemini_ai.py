@@ -9,6 +9,7 @@ client = genai.Client()
 
 response = client.models.generate_content(
     model="gemini-3.8-flash",
-    contents="give me your 1 favorite english word")
+    contents="what is the capital of france?"
+    )
 
 print(response.text)
